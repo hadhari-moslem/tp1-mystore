@@ -1,0 +1,38 @@
+:root {
+  --nm-navy: #0F2747;
+  --nm-blue: #2563EB;
+  --nm-blue-dark: #1D4ED8;
+  --nm-offwhite: #F5F8FF;
+  --nm-coral: #FF6B6B;
+  --nm-surface: #FFFFFF;
+  --nm-text: #152238;
+  --nm-muted: #5B6B82;
+  --nm-border: rgba(15, 39, 71, 0.08);
+  --nm-radius: 16px;
+  --nm-shadow-sm: 0 4px 12px rgba(15, 39, 71, 0.06);
+  --nm-shadow-md: 0 12px 30px rgba(15, 39, 71, 0.1);
+  --nm-shadow-lg: 0 20px 45px rgba(15, 39, 71, 0.14);
+  --nm-space-section: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, sans-serif;
+  background-color: var(--nm-offwhite);
+  color: var(--nm-text);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: "Sora", system-ui, sans-serif;
+}
